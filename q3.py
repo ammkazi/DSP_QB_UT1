@@ -4,6 +4,9 @@
 what is tuple in python?
 a tuple in Python is a collection data type that is ordered, 
 immutable (unchangeable), and allows duplicate elements.
+
+it can contain elements of different data types,
+including numbers, strings, and even other tuples.
 '''
 
 numbers = (10, 20, 30, 40, 50)
